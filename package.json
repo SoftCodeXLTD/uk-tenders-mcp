@@ -1,0 +1,41 @@
+{
+  "name": "uk-tenders-mcp",
+  "version": "1.0.0",
+  "description": "MCP server: lets AI assistants search open UK public-sector software and IT tenders (Contracts Finder and Find a Tender).",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "uk",
+    "tenders",
+    "procurement",
+    "contracts-finder",
+    "find-a-tender"
+  ],
+  "author": "SoftCodeX Ltd",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "bin": {
+    "uk-tenders-mcp": "index.mjs"
+  },
+  "homepage": "https://softcodex.co.uk/tenders/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SoftCodeXLTD/uk-tenders-mcp.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
