@@ -37,5 +37,6 @@
     "index.mjs",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "mcpName": "io.github.softcodexltd/uk-tenders-mcp"
 }
