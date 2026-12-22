@@ -43,7 +43,7 @@ claude mcp add uk-tenders -- npx -y github:SoftCodeXLTD/uk-tenders-mcp
 
 ## Where the data comes from
 
-The tenders come from the official [Contracts Finder](https://www.contractsfinder.service.gov.uk) and [Find a Tender](https://www.find-tender.service.gov.uk) services. SoftCodeX collects them, keeps software and IT notices, removes withdrawn and replaced ones, and publishes the result at <https://softcodex.co.uk/tenders/data.json>. The server reads that file, so it never calls the government services itself and never hits their rate limits.
+The tenders come from the official [Contracts Finder](https://www.contractsfinder.service.gov.uk) and [Find a Tender](https://www.find-tender.service.gov.uk) services. SoftCodeX collects them, keeps software and IT notices, removes withdrawn and replaced ones, and publishes the result at <https://softcodex.co.uk/tenders/uk-tenders.json>. The server reads that file, so it never calls the government services itself and never hits their rate limits.
 
 The same list is available to people at <https://softcodex.co.uk/tenders/>, where you can search, filter and export it to CSV.
 

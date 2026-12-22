@@ -8,7 +8,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
 
-const DATA_URL = process.env.TENDERS_DATA_URL || 'https://softcodex.co.uk/tenders/data.json';
+const DATA_URL = process.env.TENDERS_DATA_URL || 'https://softcodex.co.uk/tenders/uk-tenders.json';
 const CACHE_MS = 30 * 60 * 1000;
 const LICENCE = 'Contains public sector information licensed under the Open Government Licence v3.0. Data prepared by SoftCodeX (https://softcodex.co.uk/tenders/). Always check the official notice before bidding.';
 
