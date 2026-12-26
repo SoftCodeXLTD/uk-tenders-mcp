@@ -53,6 +53,7 @@ server.registerTool(
   'search_tenders',
   {
     title: 'Search open UK software and IT tenders',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description:
       'Search currently open UK public-sector tenders for software, IT services and digital work (Contracts Finder and Find a Tender). All filters are optional. Results are sorted by closing date, soonest first.',
     inputSchema: {
@@ -92,6 +93,7 @@ server.registerTool(
   'get_tender',
   {
     title: 'Get one tender by id',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: 'Return the full record for one tender, using the id from search_tenders.',
     inputSchema: { id: z.string().describe('The tender id returned by search_tenders.') },
   },
@@ -111,6 +113,7 @@ server.registerTool(
   'tender_overview',
   {
     title: 'Overview of open tenders',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: 'Counts of open tenders by region, category and closing date, plus the total stated value. Useful before searching.',
     inputSchema: {},
   },

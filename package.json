@@ -4,7 +4,8 @@
   "description": "MCP server: lets AI assistants search open UK public-sector software and IT tenders (Contracts Finder and Find a Tender).",
   "main": "index.mjs",
   "scripts": {
-    "start": "node index.mjs"
+    "start": "node index.mjs",
+    "test": "node --test test/"
   },
   "keywords": [
     "mcp",
